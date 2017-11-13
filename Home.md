@@ -2,7 +2,7 @@ Conceptually, these are the steps that happen when we run PBRT on Alicloud
 
 1. Fire up a kubernetes cluster; (k8sCreate)
 
-    python /Library/Frameworks/Python.framework/Versions/2.7/bin/ros --json create-stack --stack-name pbrt-demo --template-url /Users/eugeneliu/git_repo/RenderToolbox4/Alicloud/kube_3master.json --parameters MasterInstanceType=ecs.n4.large,WorkerInstanceType=ecs.n4.xlarge,ImageId=centos_7,NumOfNodes=2,LoginPassword=XXX`
+     python /Library/Frameworks/Python.framework/Versions/2.7/bin/ros --json create-stack --stack-name pbrt-demo --template-url /Users/eugeneliu/git_repo/RenderToolbox4/Alicloud/kube_3master.json --parameters MasterInstanceType=ecs.n4.large,WorkerInstanceType=ecs.n4.xlarge,ImageId=centos_7,NumOfNodes=2,LoginPassword=XXX
 
 2. Enable local control of kubernetes (k8sInit):
 
@@ -27,7 +27,7 @@ Restart kubelet service.
 
 5. Modify 
 
-   /etc/systemd/system/kubelet.service.d/10-kubeadm.conf
+    /etc/systemd/system/kubelet.service.d/10-kubeadm.conf
 
 on every master and worker node. Add one line 
 
@@ -44,7 +44,7 @@ And restart kubelet service again on every master and worker node.
 
 Now, flexVolume can be mounted on kubernetes cluster.
 
-6. Go to alicloud disk console (http:), manually mount the cloud disk to master ECS instance.  This should be fixed, but we aren't sure what they will do.
+6. Go to [Alicloud ECS US-West-1](https://ecs.console.aliyun.com/#/disk/region/us-west-1) (https://ecs.console.aliyun.com/#/disk/region/us-west-1), manually mount the cloud disk to master ECS instance.  This should be fixed, but we aren't sure what they will do.
 
 7, Check on master ECS instance
 
