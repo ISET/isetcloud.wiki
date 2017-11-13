@@ -9,7 +9,9 @@ This will be a command inside a matlab function (k8sCreate.m.).  This starts the
 2. Enable local control of the kubernetes cluster (k8sInit):
 The master-IP will be read by k8sCreate.  For now, we need to go to the web-page and get the master-IP.  To get the password, ask Zhenyi.
 
-    scp root@<master-IP>:/etc/kubernetes/kube.conf $HOME/.kube/config _(password needed)_
+    scp root@master-IP:/etc/kubernetes/kube.conf $HOME/.kube/config _(password needed)_
+    scp root@47.254.19.47:/etc/kubernetes/kube.conf $HOME/.kube/config EnterPasswordManually
+
 
 3.  Log in Master machine
 
