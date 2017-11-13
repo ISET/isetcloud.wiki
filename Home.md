@@ -46,7 +46,7 @@ Now, flexVolume can be mounted on kubernetes cluster.
 
 6. Go to [Alicloud ECS US-West-1](https://ecs.console.aliyun.com/#/disk/region/us-west-1) (https://ecs.console.aliyun.com/#/disk/region/us-west-1), manually mount the cloud disk to master ECS instance.  This should be fixed, but we aren't sure what they will do.
 
-7, Check on master ECS instance
+7. Check on master ECS instance
 
      fdisk -l
 
@@ -58,16 +58,16 @@ To copy the local data to cloud disk
 
 and the data will stay there even though the cluster is released later.
 
-8,  Back to local console, and create a pv and pv-claim.
+8.  Back to local console, and create a pv and pv-claim.
 
     kubectl create -f /path/to/pv.yaml
     kubectl create -f /path/to/pvc.yaml
 
-9, Then ready to roll
+9. Then ready to roll
     
     kubectl create a /path/to/job.yaml` (the directory issue really gave me a hard time)
 
-10, Define your `job.yaml`
+10. Define your `job.yaml`
 
 ```
 apiVersion: batch/v1
