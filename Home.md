@@ -1,7 +1,7 @@
 Render on Alicloud
 
 1, Fire up a kubernetes cluster;
-`python /Library/Frameworks/Python.framework/Versions/2.7/bin/ros --json create-stack --stack-name pbrt-demo --template-url /Users/eugeneliu/git_repo/RenderToolbox4/Alicloud/kube_3master.json --parameters MasterInstanceType=ecs.n4.large,WorkerInstanceType=ecs.n4.xlarge,ImageId=centos_7,NumOfNodes=2,LoginPassword=go2017Warriors`
+`python /Library/Frameworks/Python.framework/Versions/2.7/bin/ros --json create-stack --stack-name pbrt-demo --template-url /Users/eugeneliu/git_repo/RenderToolbox4/Alicloud/kube_3master.json --parameters MasterInstanceType=ecs.n4.large,WorkerInstanceType=ecs.n4.xlarge,ImageId=centos_7,NumOfNodes=2,LoginPassword=XXX`
 
 2, Enable local control of kubernetes:
 `scp root@<master-IP>:/etc/kubernetes/kube.conf $HOME/.kube/config` _(password needed)_
