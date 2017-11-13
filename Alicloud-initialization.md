@@ -2,9 +2,12 @@ Conceptually, these are the steps that happen when we run PBRT on Alicloud
 
 1. Fire up a kubernetes cluster; (k8sCreate)
 
-     python /Library/Frameworks/Python.framework/Versions/2.7/bin/ros --json create-stack --stack-name pbrt-demo --template-url /Users/eugeneliu/git_repo/RenderToolbox4/Alicloud/kube_3master.json --parameters MasterInstanceType=ecs.n4.large,WorkerInstanceType=ecs.n4.xlarge,ImageId=centos_7,NumOfNodes=2,LoginPassword=XXX
+This will be a command inside a matlab function (k8sCreate.m.).  This starts the k8s cluster on the Alicloud ECS.  The cluster is not completely configured at this point, but it is started.  You can see that the cluster is started by logging in to the console through your web browser.
 
-2. Enable local control of kubernetes (k8sInit):
+     python /Library/Frameworks/Python.framework/Versions/2.7/bin/ros --json create-stack --stack-name pbrt-demo --template-url /Users/eugeneliu/git_repo/RenderToolbox4/Alicloud/kube_3master.json --parameters MasterInstanceType=ecs.n4.large,WorkerInstanceType=ecs.n4.xlarge,ImageId=centos_7,NumOfNodes=2,LoginPassword=<you create>
+
+2. Enable local control of the kubernetes cluster (k8sInit):
+The master-IP will be read by k8sCreate.  For now, we need to go to the web-page and get the master-IP.  To get the password, ask Zhenyi.
 
     scp root@<master-IP>:/etc/kubernetes/kube.conf $HOME/.kube/config _(password needed)_
 
