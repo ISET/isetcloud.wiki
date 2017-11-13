@@ -1,0 +1,1 @@
+What you need to do to set up the GCP for PBRT.
