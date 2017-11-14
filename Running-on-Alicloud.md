@@ -2,7 +2,7 @@ After the Alicloud k8s is initialized, we still have several steps we must follo
 
 1. To copy the local data to cloud disk
 ```
-scp -r /path/to/local/data root@<master-IP>:/tmp _(password needed)_, 
+scp -r /path/to/local/data root@<master-IP>:/tmp  (you need the password that created the k8s) 
 ```
 
 2. To make sure that the data persist even after we release the cluster, we use the pv and pvc YAML files. The files for our current configuration are stored in the YAML directory.  The kubectl copy is this, but we will build a Matlab command like m2cPersistenStorage that executes
