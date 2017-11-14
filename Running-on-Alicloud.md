@@ -2,16 +2,16 @@ After the Alicloud k8s is initialized, we still have several steps we must follo
 
 1. To copy the local data to cloud disk
 
-    scp -r /path/to/local/data root@<master-IP>:/tmp _(password needed)_, 
+     scp -r /path/to/local/data root@<master-IP>:/tmp _(password needed)_, 
 
 2. To make sure that the data persist even after we release the cluster, we use the pv and pvc YAML files. The files for our current configuration are stored in the YAML directory.  The kubectl copy is this, but we will build a Matlab command like m2cPersistenStorage that executes
 
-    kubectl create -f /path/to/pv.yaml
-    kubectl create -f /path/to/pvc.yaml
+     kubectl create -f /path/to/pv.yaml
+     kubectl create -f /path/to/pvc.yaml
 
 3. Next we create a YAML file that will control your job.  This file will be pushed to the cloud using
     
-    kubectl create -f /path/to/job.yaml` (the directory issue really gave me a hard time)
+     kubectl create -f /path/to/job.yaml` (the directory issue really gave me a hard time)
 
 An example pbrt-job file is stored in the YAML directory (example-pbrt-job.yaml).  We will make Matlab scripts that take a few input arguments and create a pbrt-job.yaml file (m2cYAMLjob())
 
@@ -64,9 +64,9 @@ Error in ioctl() in TerminalWidth(): 25
 
 Go to [Alicloud ECS US-West-1](https://ecs.console.aliyun.com/#/disk/region/us-west-1), manually mount the cloud disk to master ECS instance.  Then on the master node of the k8s cluster you execute the mount command
 
-    mount /dev/vdb /tmp
+     mount /dev/vdb /tmp
 
 This enables you to copy files from cloud to local, using
 
-   scp -r root@:/tmp/remoteFile /local/directory (password needed)
+    scp -r root@:/tmp/remoteFile /local/directory (password needed)
 
