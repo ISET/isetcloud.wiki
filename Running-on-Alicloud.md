@@ -1,20 +1,21 @@
 After the Alicloud k8s is initialized, we still have several steps we must follow to run a job.  Some of these can be done using Matlab commands we will build.  Others require logging in to the master node and executing commands by hand.  Still others require entering a password.
 
 1. To copy the local data to cloud disk
-
-    scp -r /path/to/local/data root@<master-IP>:/tmp _(password needed)_, 
+```
+scp -r /path/to/local/data root@<master-IP>:/tmp _(password needed)_, 
+```
 
 2. To make sure that the data persist even after we release the cluster, we use the pv and pvc YAML files. The files for our current configuration are stored in the YAML directory.  The kubectl copy is this, but we will build a Matlab command like m2cPersistenStorage that executes
-
-    kubectl create -f /path/to/pv.yaml
-    kubectl create -f /path/to/pvc.yaml
+```
+kubectl create -f /path/to/pv.yaml
+kubectl create -f /path/to/pvc.yaml
+```
 
 3. Next we create a YAML file that will control your job.  This file will be pushed to the cloud using
-    
-     kubectl create -f /path/to/job.yaml` (the directory issue really gave me a hard time)
-
+```    
+kubectl create -f /path/to/job.yaml` (the directory issue really gave me a hard time)
+```
 An example pbrt-job file is stored in the YAML directory (example-pbrt-job.yaml).  We will make Matlab scripts that take a few input arguments and create a pbrt-job.yaml file (m2cYAMLjob())
-
 
 ```
 apiVersion: batch/v1
@@ -44,9 +45,10 @@ spec:
 ```
 
 4. Check your render process
-
-    kubectl get pod -a
-    kubectl logs -f pod-name
+```
+kubectl get pod -a
+kubectl logs -f pod-name
+```
 
 Output like this: 
 ```
