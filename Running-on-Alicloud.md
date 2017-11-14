@@ -2,19 +2,16 @@
 
     scp -r /path/to/local/data root@<master-IP>:/tmp _(password needed)_, 
 
-and the data will stay there even though the cluster is released later.
-
-2. Back to local console, and create a pv and pv-claim.
+2. To make sure that the data persist even after we release the cluster, we use the pv and pvc YAML files. The files for our current configuration are stored in the YAML directory.  The kubectl copy is this, but we will build a Matlab command like m2cPersistenStorage that executes
 
     kubectl create -f /path/to/pv.yaml
     kubectl create -f /path/to/pvc.yaml
 
-3. Next you will create a YAML file that will control your job and push that file up to the cloud using
+3. Next we create a YAML file that will control your job.  This file will be pushed to the cloud using
     
     kubectl create -f /path/to/job.yaml` (the directory issue really gave me a hard time)
 
-To define your `job.yaml`, it will look something like this
-
+An example pbrt-job file is stored in the YAML directory (example-pbrt-job.yaml).  We will make Matlab scripts that take a few input arguments and create a pbrt-job.yaml file (m2cYAMLjob())
 
 
 ```
@@ -30,13 +27,13 @@ spec:
     spec:
       containers:
       - name: pbrt #choose a container name
-        image: rendertoolbox/pbrt-v2-spectral #Define your docker image
-        workingDir: "/tmp/pbrt" #Working directory where your pbrt and related files are saved.
+        image: rendertoolbox/pbrt-v2-spectral     # Define your docker image
+        workingDir: "/tmp/pbrt"                   # Working directory where pbrt and related files are saved.
         command: ["pbrt"] 
-        args: ["scene.pbrt"] #Choose a file to render.
+        args: ["scene.pbrt"]                      # The PBRT scene file to render.
         volumeMounts: 
           - name: pv-storage
-            mountPath: "/tmp" #Alicloud disk mounted directory
+            mountPath: "/tmp"                     # Alicloud disk mounted directory
       volumes:
       - name: pv-storage
         persistentVolumeClaim:
@@ -44,7 +41,9 @@ spec:
       restartPolicy: OnFailure
 ```
 
-11, Check your render process
+4. Check your render process
+
+    kubectl get pod -a
     kubectl logs -f pod-name
 
 Output like this: 
@@ -59,8 +58,7 @@ Rendering: [+++++++++++++++++++++++++++++++++++++++++++]  (14.6s)
 Error in ioctl() in TerminalWidth(): 25
 ```
 
-12, Download file from alicloud disk
-Redo step 6 and 
+5. Download file from alicloud disk/  Redo step 6 and 
 
     mount /dev/vdb /tmp
 
