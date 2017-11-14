@@ -66,4 +66,5 @@ Go to [Alicloud ECS US-West-1](https://ecs.console.aliyun.com/#/disk/region/us-w
 
 This enables you to copy files from cloud to local, using
 
-   scp
+   scp -r root@:/tmp/remoteFile /local/directory (password needed)
+
