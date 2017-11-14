@@ -8,11 +8,10 @@ This will be a command inside a matlab function (k8sCreate.m.).  This starts the
 
 2. Enable local control of the kubernetes cluster (k8sInit):
 The master-IP will be read by k8sCreate.  For now, we need to go to the web-page and get the master-IP.  To get the password, ask Zhenyi.
-
-     scp root@master-IP:/etc/kubernetes/kube.conf $HOME/.kube/config Enter password manually
-
-     scp root@47.254.19.47:/etc/kubernetes/kube.conf $HOME/.kube/config EnterPasswordManually
-
+```
+scp root@master-IP:/etc/kubernetes/kube.conf $HOME/.kube/config Enter password manually
+scp root@47.254.19.47:/etc/kubernetes/kube.conf $HOME/.kube/config EnterPasswordManually
+```
 You can check that you succeeded in connecting to the cluster by running
 
     kubetctl get node
@@ -25,7 +24,9 @@ First, you login to the Master node
 
 4. Next, install alicloud disk driver. In principle we shouldn't have to this or the next several steps. The Alicloud team said they would fix this for us in the next release. Get Installation package
 
-    wget http://aliacs-k8s.oss.aliyuncs.com/rpm/1.7.2/alicloud-disk-1.7.2-1.0.x86_64.rpm
+```
+wget http://aliacs-k8s.oss.aliyuncs.com/rpm/1.7.2/alicloud-disk-1.7.2-1.0.x86_64.rpm
+```
 
 Install drive package 
 
@@ -57,7 +58,9 @@ Now, flexVolume can be mounted on kubernetes cluster.
 
 7. Check on master ECS instance
 
-     fdisk -l
+```
+fdisk -l
+```
 
 An unmounted disk is appeared at bottom, name: /dev/vdb(or vdc or vde) Mount the cloud disk to /tmp folder(default available folder)
 
