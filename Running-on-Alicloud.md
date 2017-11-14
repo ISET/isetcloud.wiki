@@ -58,13 +58,12 @@ Rendering: [+++++++++++++++++++++++++++++++++++++++++++]  (14.6s)
 Error in ioctl() in TerminalWidth(): 25
 ```
 
-5. Download file from alicloud disk/  Redo step 6 and 
+5. Download file from alicloud disk.  After the jobs complete, for some reason Alicloud decides to detach the storage from our nodes.  That's ridiculous.  This forces us to reattach.  So we have to redo step 6 on the Initialization.  We are complaining.  To remind you, that step is
+
+Go to [Alicloud ECS US-West-1](https://ecs.console.aliyun.com/#/disk/region/us-west-1), manually mount the cloud disk to master ECS instance.  Then on the master node of the k8s cluster you execute the mount command
 
     mount /dev/vdb /tmp
 
-then you will be able to copy file from cloud to local.
+This enables you to copy files from cloud to local, using
 
-Copying data to the disk mounted on the master node. 
-
-Running PBRT jobs on the Alicloud k8s system.
-
+   scp
