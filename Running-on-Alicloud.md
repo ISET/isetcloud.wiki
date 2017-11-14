@@ -1,3 +1,5 @@
+After the Alicloud k8s is initialized, we still have several steps we must follow to run a job.  Some of these can be done using Matlab commands we will build.  Others require logging in to the master node and executing commands by hand.  Still others require entering a password.
+
 1. To copy the local data to cloud disk
 
     scp -r /path/to/local/data root@<master-IP>:/tmp _(password needed)_, 
