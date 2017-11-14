@@ -31,7 +31,7 @@ spec:
       containers:
       - name: pbrt #choose a container name
         image: rendertoolbox/pbrt-v2-spectral     # Define your docker image
-        workingDir: "/tmp/pbrt"                   # Working directory where pbrt and related files are saved.
+        workingDir: "/tmp/pbrt"                   # Where pbrt and related files are saved.
         command: ["pbrt"] 
         args: ["scene.pbrt"]                      # The PBRT scene file to render.
         volumeMounts: 
