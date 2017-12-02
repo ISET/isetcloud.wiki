@@ -4,5 +4,9 @@ The GCP platform is more mature at present.  The Alicloud platform is being upgr
 
 You must have python installed on your path.  You also need kubectl and some other stuff.  This is currently defined on the RenderToolbox4 cloud computing pages, which will be moved here.
 
+Move this site and nearby ones here
+
+https://github.com/RenderToolbox/RenderToolbox4/wiki/Google-setup
+
 
 
