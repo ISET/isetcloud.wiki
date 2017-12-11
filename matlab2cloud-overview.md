@@ -1,4 +1,4 @@
-## **matlab2cloud **classes
+## matlab2cloud classes
 
 We have the classes.
 
