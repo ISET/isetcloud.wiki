@@ -16,8 +16,6 @@ Once you download and install, initialization is simply this
 
 A typical output of the gcloud init is 
 
-## Running "gcloud init"
-
 ```
 gcloud init
 Welcome! This command will take you through the configuration of gcloud.
