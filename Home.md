@@ -4,7 +4,7 @@ These methods require that you have python installed on your path.  You also nee
 
 ***
 
-At the end of the sidebar you will see that we built an implementation for Alibaba Cloud, as well. But the interface to that system was hard to control strictly programmatically - some web pages needed to be clicked.  So for now we decided to focus on GCP.
+**N.B.** At the end of the sidebar you will see that we built an implementation for Alibaba Cloud, as well. But the interface to that system was hard to control strictly programmatically - some web pages needed to be clicked.  So for now we decided to focus on GCP.
 
 
 
