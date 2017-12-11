@@ -1,5 +1,5 @@
 * [Introduction](Home)
-* [Google initialization](Google-overview)
+* [Installation](Google-installation)
    * [Project and user](Create-project-and-add-user)
    * [Command line tools](Gcloud-sdk)
 * [Starting kubernetes](Kubernetes-init)
