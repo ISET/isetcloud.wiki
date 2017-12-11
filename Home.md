@@ -2,7 +2,7 @@ This **matlab2cloud** toolbox simplifies running docker images managed by kubern
 
 Initially we developed these methods for a computer graphics rendering application (see [pbrt2ISET](https://github.com/RenderToolbox/pbrt2ISET/wiki)). We were making extensive use of a complex graphics rendering program (PBRT) that we ran in parallel, on many scenes.  To do this, we implemented PBRT in a docker image that could be run in parallel using the **kubernetes** system. The **matlab2cloud** toolbox generalizes what we learned in that context to a broader set of use cases.  We expect to use this toolbox for neuroimaging and vision science simulation applications.
 
-To use this toolbox, you will need to have the Gcloud SDK installed on your system.  See the installation instructions.
+To use this toolbox, you will need to have the Gcloud SDK installed on your system.  See the [installation instructions](Google-installation).
 
 
 ***
