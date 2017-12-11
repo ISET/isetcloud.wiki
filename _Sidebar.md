@@ -3,3 +3,5 @@
    * [Project and user](Create-project-and-add-user)
    * [Command line tools](Google-utilities)
 * [Data management](Data-management)
+* [Process control](Process-control)
+* [Utilities](Utilities)
