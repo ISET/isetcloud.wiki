@@ -1,4 +1,4 @@
-This **matlab2cloud** toolbox simplifies running docker images managed by kubernetes (k8s) from Matlab. This implementation runs only on the Google Cloud Platform (GCP).  
+This **matlab2cloud** toolbox simplifies running docker images managed by kubernetes (k8s) from Matlab. This implementation runs only on the Google Cloud Platform ([GCP](https://en.wikipedia.org/wiki/Google_Cloud_Platform)).  
 
 We developed these methods for a computer graphics rendering application (see [pbrt2ISET](https://github.com/RenderToolbox/pbrt2ISET/wiki)). In that case, we were making extensive use of a complex graphics rendering program (PBRT). We wanted to run PBRT in parallel, on many scenes; so we implemented PBRT in a docker image that could be distributed across many machines, using kubernetes. The **matlab2cloud** toolbox generalizes what we learned in that context to a broader set of use cases.  For example, we expect to use this methodology to for neuroimaging and vision science simulation applications.
 
