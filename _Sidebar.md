@@ -10,4 +10,5 @@
 
 
 ***
+* [Alicloud initialization](Alicloud-initialization)
 * [Running on alicloud](Running-on-Alicloud)
