@@ -1,4 +1,4 @@
-## Data management
+**This needs to be re-written - it was just copied from RTB4.**
 
 To run the calculation you will need to move data back and forth to the cluster.  Right now, we generate most of the data locally (e.g., pbrt scene files).  The only thing that we do on the cloud is move the fully configured files to the GCE and then run PBRT remotely.  Of course, we also copy the outputs of the rendering back to the local machine.
 
