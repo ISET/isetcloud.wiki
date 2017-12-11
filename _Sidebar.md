@@ -1,6 +1,7 @@
 * [Introduction](Home)
 * [Google initialization](Google-overview)
    * [Project and user](Create-project-and-add-user)
+   * [Gcloud init](Gcloud-init)
    * [Command line tools](Google-utilities)
 * [Data management](Data-management)
 * [Process control](Process-control)
