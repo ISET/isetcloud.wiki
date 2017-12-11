@@ -3,5 +3,6 @@
    * [Project and user](Create-project-and-add-user)
    * [Command line tools](Gcloud-sdk)
 * [Data management](Data-management)
+* [Starting k8s](Kubernetes-init)
 * [Process control](Process-control)
 * [Utilities](Utilities)
