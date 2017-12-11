@@ -18,28 +18,7 @@ The function rtbBatchRenderer (Render Toolbox Batch Renderer) and related functi
 
 Whether you run locally or on a Google Cloud Engine (GCE) is determined by how you set up critical slots in the "hints" variable (see below). In many cases we want to render multiple images, and using a kubernetes cluster on the GCE greatly speeds up the rendering. This page describes how to configure your computer and set the parameters so that the Docker container with pbrt is executed on Google Cloud Engine.
 
-
-
-
-## RenderToolbox4 hints settings
-
-To invoke the GCE with a kubernetes cluster, you must set certain slots in the 'hints' variable created by RenderToolbox4. The critical variables are in hints.bathRenderStrategy.renderer.  If these are set properly, then the function rtbCloudInit() will call the relevant system commands to spin up the kubernetes cluster on the GCE.
-
-```
-hints.batchRenderStrategy.renderer = RtbPBRTCloudRenderer(hints);  % NOT SURE ABOUT ORDERING BUT THIS WORKS
-hints.batchRenderStrategy.renderer.pbrt.dockerImage = 'gcr.io/primal-surfer-140120/pbrt-v2-spectral-gcloud';
-hints.batchRenderStrategy.renderer.cloudFolder = ...
-    fullfile('gs://primal-surfer-140120.appspot.com',hints.recipeName);
-
-%% Initialize for kubernetes on google cloud
-rtbCloudInit(hints);
-```
-
-
-
-
-
-## RenderToolbox4 utilties
+## matlab2cloud classes
 
 We have the classes.
 
@@ -48,15 +27,17 @@ We have the classes.
 
 These are in progress.
 
-We have 
+We use mc<> for the name space of **matlab2cloud**.
 
-    rtbKubectlConfig 
-    rtbDockerConfig 
-    rtbKubernetesExists
-    rtbDockerExists
-    rtbDockerTest
+We have these utilities
 
-to make the paths to these programs right.  The kubectl one is pretty lame, but at least it reminds us of what to do.
+    mcConfig - What it does ....
+    mcKubectlConfig - What it does
+    mcDockerConfig 
+    mcKubernetesExists
+    mcDockerExists
+    mcDockerTest
+
 
 
 
