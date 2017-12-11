@@ -2,7 +2,9 @@ This **matlab2cloud** toolbox simplifies running docker images managed by kubern
 
 These methods require that you have python installed on your path.  You also need kubectl and gsutil. See the installation instructions.  The instructions apply to GCP.  
 
-We built an implementation for Alibaba Cloud, as well. But there interface did not make it simple to work strictly programmatically - some web pages needed to be clicked.  So for now we decided to focus on GCP.
+***
+
+At the end of the sidebar you will see that we built an implementation for Alibaba Cloud, as well. But the interface to that system was hard to control strictly programmatically - some web pages needed to be clicked.  So for now we decided to focus on GCP.
 
 
 
