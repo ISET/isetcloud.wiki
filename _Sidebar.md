@@ -1,5 +1,3 @@
 * [Introduction](Home)
-* Initialization
-  * [Alicloud](Alicloud-initialization)
+* [Google initialization](Google-initialization)
 * Invoking PBRT2ISET
-  * [Alicloud](Running-on-Alicloud)
