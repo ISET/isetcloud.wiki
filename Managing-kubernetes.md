@@ -1,3 +1,7 @@
+gCloud
+Configlist
+clusterRm
+setDockerImage
 
 ### Starting k8s
 ```
