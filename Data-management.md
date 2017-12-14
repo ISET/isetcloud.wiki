@@ -1,11 +1,72 @@
-**This needs to be re-written - it was just copied from RTB4.**
+%% list contents in the default or specified bucket 
 
-To run the calculation you will need to move data back and forth to the cluster.  Right now, we generate most of the data locally (e.g., pbrt scene files).  The only thing that we do on the cloud is move the fully configured files to the GCE and then run PBRT remotely.  Of course, we also copy the outputs of the rendering back to the local machine.
+gcp.ls  % Tells you which budkets you have
 
-The functions that manage the upload and download are rtbCloudUpload() and rtbCloudDownload().
+gcp.ls(cloudBucket)  % Lists the bucket contents
 
-We are implementing utilities to list the files that are on the cloud and to remove them (using the gcloud class that are developing the RenderToolbox).
+%% Creat a new bucket. 
 
-When you render on the cloud, the rtbBatchRenderer() returns almost immediately; it just submits the jobs to be run. Before downloading, you want to check whether the jobs are completed.  The current logic is that rtbCloudDownload() checks whether the jobs are completed.  If they are not, it returns empty.  You keep polling until the jobs are completed, at which point the downloads are executed.
+% For more details on make bucket (mb) see
+%
+%  https://cloud.google.com/storage/docs/gsutil/commands/mb.
+%
+% The entire Google Cloud Storage has a single namespace, so you will
+% not be allowed to create a bucket with a name already in use by
+% another user.
+%
+% Note that bucketnames can contain only lowercase letters, numbers,
+% dashes (-), and dots (.)  Further rules
+%
+% * Bucket names must start and end with a number or letter.
+% * Bucket names must contain 3 to 63 characters. Names containing dots can
+%   contain up to 222 characters, but each dot-separated component can be
+%   no longer than 63 characters.
+%
+% This command gives you all the rules in selecting names. 
+%
+%    system('gsutil help naming')
 
-There is an issue about pbrt-v2-spectral.  Running on GCE we have to move the data from the bucket into the local machine. (This technology is in flux, because it is now possible to mount the same data on multiple machines). For now, however, we handle the data movement using a script that downloads from the storage bucket to the machine.  This is an edit of the pbrt-v2-spectral container that is essential to run on GCE. The script downloads the data from the gcloud bucket, runs PBRT, and uploads the results to bucket. 
+bucket_new = 'gs://vistabucket';
+gcp.bucketCreate(bucket_new);
+gcp.ls 
+
+%% Upload a file or a folder to vistabucket
+
+% Can we upload a directory?
+% Can we upload a cell array of file names
+
+tic
+localTestfile = fullfile(mcRootPath,'google','@gCloud','testfile.m');
+remoteTestfile = gcp.upload(testfile,bucket_new);
+
+readme = fullfile(mcRootPath,'README.md');
+remoteReadme = gcp.upload(readme,bucket_new);
+
+% This should return a cell array of file names
+files = gcp.ls(bucket_new);
+
+toc
+
+%% Download the testfile.m from the vistabucket to the local directory
+
+tic
+cloudpath = fullfile(bucket_new,'testfile.m');
+localpath = fullfile(mcRootPath,'local');
+gcp.download(cloudpath, localpath);
+dir(localpath)
+toc
+
+%% Remove the objects
+
+gcp.rm(files{1}); gcp.ls(bucket_new)
+gcp.rm(files{2}); gcp.ls(bucket_new)
+
+%% remove a bucket
+gcp.rm(bucket_new)
+gcp.ls
+
+
+
+%%
+
+```
