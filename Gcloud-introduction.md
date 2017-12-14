@@ -1,11 +1,15 @@
+The basic gcloud interactions are described here.  We provide more details about the functions and their use in SOME OTHER PAGE.
+
+### Initializing
 ```
 % Initialize ISET and verify that the 
 ieInit;
 if ~mcDockerExists, mcDockerConfig; end % check whether we can use docker
 if ~mcGcloudExists, mcGcloudConfig; end % check whether we can use google cloud sdk;
+```
 
-%%  gCloud initialization 
-
+### Starting k8s
+```
 % We are initializing a k8s cluster up on our account.  Also, we are
 % setting the bucket where we store stuff.
 %
@@ -109,3 +113,4 @@ gcp.Configlist;
 % Something like cluster delete
 
 %%
+```
