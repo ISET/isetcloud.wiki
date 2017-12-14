@@ -2,7 +2,7 @@
 * [Installation](Google-installation)
    * [Project and user](Create-project-and-add-user)
    * [Command line tools](Gcloud-sdk)
-* [Matlab to cloud overview](matlab2cloud-overview)
+* [Getting started](Getting-started)
 * [Starting kubernetes](Kubernetes-init)
 * [Bucket management](Data-management)
 * [Process control](Process-control)
