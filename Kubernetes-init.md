@@ -23,3 +23,18 @@ toc;
 
 gcp.Configlist;   % TODO - make the return format look a little nicer
 ```
+More words
+```
+%% Remove an existing cluster
+
+gcp.clusterRm(clusterName);
+gcp.Configlist;
+
+%% Push one docker image from docker hub
+% gcp.setDockerImage
+
+%%  How do we shut down the k8s?
+
+% This may be important for saving money!
+% Something like cluster delete
+```
