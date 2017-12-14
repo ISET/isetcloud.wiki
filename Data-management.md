@@ -1,3 +1,7 @@
+Upload, download, ls, rm
+
+```
+
 %% list contents in the default or specified bucket 
 
 gcp.ls  % Tells you which budkets you have
@@ -64,8 +68,6 @@ gcp.rm(files{2}); gcp.ls(bucket_new)
 %% remove a bucket
 gcp.rm(bucket_new)
 gcp.ls
-
-
 
 %%
 
