@@ -6,6 +6,7 @@
    * [Kubernetes (k8s) management](Managing-kubernetes)
    * [Bucket management](Data-management)
 * [Process control](Process-control)
+* [Setup TensorFlow](Setup-TensorFlow)
 * [Utilities](Utilities)
 
 
