@@ -7,6 +7,8 @@
    * [Bucket management](Data-management)
 * [Process control](Process-control)
 * [Setup TensorFlow](Setup-TensorFlow)
+  * [Training](Tensorflow-training)
+  * [Evaluation](TensorFlow-evaluation)
 * [Utilities](Utilities)
 
 
