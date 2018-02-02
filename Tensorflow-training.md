@@ -1,5 +1,3 @@
-## Model training
-
 ### Getting data
 
 ### Formatting the data
