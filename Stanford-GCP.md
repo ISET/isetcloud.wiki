@@ -1,9 +1,10 @@
 
-Wandell login through an ssh command
 
-Kill Xvnc if you forget to close elsewhere.
+Login through an ssh command and kill Xvnc if you forget to close elsewhere.
+
+Typically, use Microsoft Remote Desktop with these parameters
+
 ```
-RDT
 No gateway configured
 Resolution: Native
 Colors:  True COlor (24 bit)
