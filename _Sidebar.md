@@ -11,8 +11,8 @@
   * [Evaluation](TensorFlow-evaluation)
 * [Utilities](Utilities)
 
-
 ***
+* [Stanford RDT Notes](Stanford-GCP)
 * [Alicloud initialization](Alicloud-initialization)
 * [Running on alicloud](Running-on-Alicloud)
 * [City scene and Keras](Keras-project)
