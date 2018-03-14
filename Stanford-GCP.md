@@ -1,6 +1,22 @@
 
 
-Login through an ssh command and kill Xvnc if you forget to close elsewhere.
+If you forget to close the RDT somewhere and you need to kill it and start it locally, try
+
+    % sudo service xrdp restart
+
+This will restart Everybody!
+
+login through an ssh command and kill Xvnc if you forget to close elsewhere.
+
+     ps aux | grep Wandell | grep Xvnc
+
+Then you kill your Xvnc process and leave others alone.
+
+Or 
+
+     killall -u wandell
+
+
 
 Typically, use Microsoft Remote Desktop with these parameters
 
