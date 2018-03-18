@@ -25,3 +25,8 @@ on /share/wandell/data/Renderings - there are specific city blocks and placement
 
 on /share/wandell/data/Assets/city is the whole city scene.
 
+## Useful data sets
+
+Let's make a list here.  KITTI and other links.
+
+* http://suncg.cs.princeton.edu/
