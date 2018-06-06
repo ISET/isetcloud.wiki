@@ -1,4 +1,6 @@
-The basic gcloud interactions are described here.  We provide more details about the functions and their use in SOME OTHER PAGE.
+The basic gcloud interactions are described here.  We provide more details about the functions and their use in the following pages.
+
+This page walks through an overview script s_mcTrain_and_Eval which is in isetcloud/scripts.
 
 ### Initializing
 ```
