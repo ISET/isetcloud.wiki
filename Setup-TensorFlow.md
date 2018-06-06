@@ -1,5 +1,5 @@
 
-Here are the [various things you must do to install tensorflow on your machine](https://github.com/tensorflow/models/blob/master/research/object_detection/g3doc/installation.md).
+Here are the [various things you must do to install tensorflow on your machine](https://github.com/tensorflow/models/blob/master/research/object_detection/g3doc/installation.md).  In this wiki, we are assuming your local machine is a Mac.  (In some cases we indicate what you need to do on a Ubuntu machine.)
 
 There are two main types of actions.  First, we select and train the model with training data.  Once the model is trained, we apply it to new data.
 
