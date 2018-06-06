@@ -1,3 +1,6 @@
+
+Here are the [various things you must do to install tensorflow on your machine](https://github.com/tensorflow/models/blob/master/research/object_detection/g3doc/installation.md).
+
 There are two main types of actions.  First, we select and train the model with training data.  Once the model is trained, we apply it to new data.
 
 Some of these actions we ask you to do by hand.  For example, if you are downloading a specific data set and converting it to tensorflow format, we give an you an example but not a universal function.
