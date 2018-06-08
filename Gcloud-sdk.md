@@ -1,15 +1,15 @@
-The GCP interactions are managed programmatically the gsutil, gcloud and kubectl functions. The suite of tools managed by these command lines are the Gcloud software developers kit (SDK). The Matlab calls we implemented are just wrappers that invoke these tools. 
+The GCP interactions are managed programmatically using the gsutil, gcloud and kubectl functions. The suite of tools managed by these command lines are the Gcloud software developers kit (SDK). The Matlab calls we implemented are just wrappers that invoke these tools. 
 
-To run the **isetcloud** functions, then, you must have access to the Gcloud SDK. 
+To run the **isetcloud** functions you must have access to the gcloud SDK. 
 
 ## Linux (Ubuntu) platform
 
-The critical utilities are gsutil and gcloud.  These should be installed for everybody by a sysadmin.  You can see if they are on your path by typing
+The critical utilities are gsutil and gcloud.  These should be installed for everybody on the Ubuntu system by a sysadmin.  You can see if they are on your path by typing
 
     which gsutil
     which gcloud
 
-Your sysadmin will need to install the google command line tools and kubernetes as described on [this site](https://cloud.google.com/sdk/).
+Your sysadmin should also install the google command line tools and kubernetes as described on [this site](https://cloud.google.com/sdk/).  Here were the critical instructions (you can copy and paste from this)
 ```
 # Create environment variable for correct distribution
 export CLOUD_SDK_REPO="cloud-sdk-$(lsb_release -c -s)"
@@ -24,27 +24,27 @@ curl https://packages.cloud.google.com/apt/doc/apt-key.gpg | sudo apt-key add -
 sudo apt-get update && sudo apt-get install google-cloud-sdk
 ```
 
-To add kubectl do this
+Finally, make sure you have kubectl installed.  Do this
 
     sudo apt-get install kubectl
 
 ## Mac
 
-On a Mac, you will have to download them for yourself. The SDK package can be downloaded for different operating systems, and it includes these functions [gcloud, gsutil, kubectl](https://cloud.google.com/sdk/). Once the archive is downloaded and extracted, run
+On a Mac, you download and install for yourself. The SDK package can be downloaded for different operating systems, and it includes these functions [gcloud, gsutil, kubectl](https://cloud.google.com/sdk/). Once the archive is downloaded and extracted, run
 
     ./google-cloud-sdk/install.sh
 
-You will need to make an explicit call to install kubernetess tools
+You will need to make an explicit call to install kubernetes tools
 
     gcloud components install kubectl
 
 ## Customizing for your account (all systems)
 
-To initialize access to your account from the command line, run this command
+For either Ubuntu or Mac, you initialize access to your account from the command line by this initialization command. Then answer the questions.
 
     gcloud init
 
-A typical output of the gcloud init is 
+A typical output of the gcloud init interaction is below.
 
 ```
 gcloud init
