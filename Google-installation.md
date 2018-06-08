@@ -10,6 +10,11 @@ The installation process involves
 
 The notes in this section explain these steps.
 
+At this time, while it is possible to install these methods on a local machine (e.g., a Mac), we are describing the installation on an Ubuntu system that we have running on a virtual machine on the GCP.  By using this shared system, you do not have to much for installation.  The hard parts are handled by the system manager (us).
+
+The Ubuntu system we are using must be at least version 16.04.  
+
+
 
 
 
