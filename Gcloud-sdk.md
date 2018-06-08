@@ -2,10 +2,9 @@ The GCP interactions are managed programmatically the gsutil, gcloud and kubectl
 
 To run the **isetcloud** functions, then, you must have access to the Gcloud SDK. 
 
-## On a Linux machine
+## Linux (Ubuntu) platform
 
 The critical utilities are gsutil and gcloud.  These should be installed for everybody by a Sys Admin.  You can see if they are on your path by typing
-
 
     which gsutil
     which gcloud
