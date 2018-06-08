@@ -19,7 +19,9 @@ You will need to make an explicit call to install kubernetess tools
 
     gcloud components install kubectl
 
-Once you download and install, initialization is simply this
+## Customizing for your account
+
+To initialize access to your account from the command line, run this command
 
     gcloud init
 
