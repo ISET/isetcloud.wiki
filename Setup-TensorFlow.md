@@ -1,7 +1,9 @@
 
-Here are the [various things you must do to install tensorflow on your machine](https://github.com/tensorflow/models/blob/master/research/object_detection/g3doc/installation.md).  In this wiki, we are assuming your local machine is a Mac.  (In some cases we indicate what you need to do on a Ubuntu machine.)
+Here are [things you must do to install tensorflow](https://github.com/tensorflow/models/blob/master/research/object_detection/g3doc/installation.md).  In this wiki, we have instructions for an Ubuntu machine and a Mac. The Mac instructions are not complete.
 
-## General installation
+## Linux  installation
+
+## MAC installation
 
 You may need to install the Mac xcode command line tools.  Also, if you did not install python with tk, you will need to uninstall and reinstall.
 
