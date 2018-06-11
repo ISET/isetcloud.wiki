@@ -34,8 +34,7 @@ We then had some challenges with the protobuf installation.  There was an [issue
 protoc object_detection/protos/*.proto --python_out=.
 ```
 
-We added this line to the .bashrc
-
+We added this line to the .bashrc, which is personalized for wandell.  You should change the directory to your own TFLOWMODELS
 ```
 # From tensorflow/models/research/
 TFLOWMODELS="/home/wandell/Documents/MATLAB/tensorflow/models/research"
@@ -44,10 +43,19 @@ TFLOWMODELS="/home/wandell/Documents/MATLAB/tensorflow/models/research"
 # We are worried that there is an extra colon at the front of this.  Maybe we sh
 ould check the PYTHONPATH variable
 export PYTHONPATH=$PYTHONPATH:$TFLOWMODELS:$TFLOWMODELS'/slim'
+```
+This test ran correctly.  The first time, though, it built the matplotlib fonts.  Subsequent tests do not print out the patplotlib message.
 
 ```
+python object_detection/builders/model_builder_test.py
+/usr/lib/python2.7/dist-packages/matplotlib/font_manager.py:273: UserWarning: Matplotlib is building the font cache using fc-list. This may take a moment.
+  warnings.warn('Matplotlib is building the font cache using fc-list. This may take a moment.')
+...............
+----------------------------------------------------------------------
+Ran 15 tests in 0.073s
 
-
+OK
+```
 
 ## MAC installation
 
