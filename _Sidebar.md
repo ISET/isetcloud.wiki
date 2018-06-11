@@ -6,6 +6,7 @@
 * [Getting started](Getting-started)
    * [Kubernetes (k8s) management](Managing-kubernetes)
    * [Bucket management](Data-management)
+* [Rendering](PBRT-rendering)
 * [Training](Tensorflow-training)
 * [Evaluation](TensorFlow-evaluation)
 * [Process control](Process-control)
