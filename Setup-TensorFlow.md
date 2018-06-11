@@ -5,7 +5,7 @@ Here are [things you must do to install tensorflow](https://github.com/tensorflo
 ## Linux  installation
 We installed tensorflow on the vistalab virtual machine on GCP.  We had to do some manual work.  
 
-The main installation work flow was taken from [this web-page]((https://github.com/tensorflow/models/blob/master/research/object_detection/g3doc/installation.md))
+The main installation work flow was taken from [this web-page](https://github.com/tensorflow/models/blob/master/research/object_detection/g3doc/installation.md))
 
 The first two sections worked without any real problem.
 
