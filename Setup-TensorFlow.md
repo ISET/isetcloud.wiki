@@ -1,7 +1,53 @@
 
-Here are [things you must do to install tensorflow](https://github.com/tensorflow/models/blob/master/research/object_detection/g3doc/installation.md).  In this wiki, we have instructions for an Ubuntu machine and a Mac. The Mac instructions are not complete.
+Here are [things you must do to install tensorflow](https://github.com/tensorflow/models/blob/master/research/object_detection/g3doc/installation.md).  In this wiki, we have instructions for an Ubuntu machine and a Mac. The Mac instructions are not complete. 
+
 
 ## Linux  installation
+We installed tensorflow on the vistalab virtual machine on GCP.  We had to do some manual work.  
+
+The main installation work flow was taken from [this web-page]((https://github.com/tensorflow/models/blob/master/research/object_detection/g3doc/installation.md))
+
+The first two sections worked without any real problem.
+
+```
+# For CPU
+pip install tensorflow
+sudo apt-get install protobuf-compiler python-pil python-lxml python-tk
+sudo pip install Cython
+sudo pip install jupyter
+sudo pip install matplotlib
+```
+Then we did the cocoapi installation
+
+```
+git clone https://github.com/cocodataset/cocoapi.git
+cd cocoapi/PythonAPI
+make
+cp -r pycocotools <path_to_tensorflow>/models/research/
+```
+
+We then had some challenges with the protobuf installation.  There was an [issues thread](https://github.com/tensorflow/models/issues/4002) we found from the error that told us we needed to have protoc3 and how to do the installation.  We put the source code in /usr/local/share and we replaced the /usr/bin/protoc with links to the new installation of protoc.  The protoc3 installation worked
+
+```
+# After installing protoc3 properly,
+# Execute this line from tensorflow/models/research/
+protoc object_detection/protos/*.proto --python_out=.
+```
+
+We added this line to the .bashrc
+
+```
+# From tensorflow/models/research/
+TFLOWMODELS="/home/wandell/Documents/MATLAB/tensorflow/models/research"
+#echo $TFLOWMODELS
+
+# We are worried that there is an extra colon at the front of this.  Maybe we sh
+ould check the PYTHONPATH variable
+export PYTHONPATH=$PYTHONPATH:$TFLOWMODELS:$TFLOWMODELS'/slim'
+
+```
+
+
 
 ## MAC installation
 
