@@ -2,13 +2,13 @@
 * [Installation](Google-installation)
    * [Project and user](Create-project-and-add-user)
    * [Command line tools](Gcloud-sdk)
+   * [TensorFlow](Setup-TensorFlow)
 * [Getting started](Getting-started)
    * [Kubernetes (k8s) management](Managing-kubernetes)
    * [Bucket management](Data-management)
+* [Training](Tensorflow-training)
+* [Evaluation](TensorFlow-evaluation)
 * [Process control](Process-control)
-* [Setup TensorFlow](Setup-TensorFlow)
-  * [Training](Tensorflow-training)
-  * [Evaluation](TensorFlow-evaluation)
 * [Utilities](Utilities)
 
 ***
