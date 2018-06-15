@@ -1,6 +1,9 @@
-## Customizing for your account (all systems)
+After you have
 
-For either Ubuntu or Mac, you initialize access to your account from the command line by this initialization command. Then answer the questions.
+*  Created a GCP account and project
+*  Installed the command line tools
+
+then you must initialize access to your account from the command line. This happens by responding to the queries when you run
 
     gcloud init
 
