@@ -6,9 +6,13 @@
    * [TensorFlow](Setup-TensorFlow)
 * [Computer graphics](PBRT-rendering)
 * [Machine learning](Tensorflow-training)
-* [Evaluation](TensorFlow-evaluation)
+   * [Training](Tensorflow-training)
+   * [Evaluation](TensorFlow-evaluation)
 * [Process control](Process-control)
-* [Utilities](Utilities)
+   * [Getting started](Getting-started)
+   * [Kubernetes (k8s) management](Managing-kubernetes)
+   * [Bucket management](Data-management)
+   * [Utilities](Utilities)
 
 ***
 * [Stanford RDT Notes](Stanford-GCP)
@@ -16,6 +20,3 @@
 * [Alicloud initialization](Alicloud-initialization)
 * [Running on alicloud](Running-on-Alicloud)
 * [Support information](Support-information)
-* [Getting started](Getting-started)
-   * [Kubernetes (k8s) management](Managing-kubernetes)
-   * [Bucket management](Data-management)
