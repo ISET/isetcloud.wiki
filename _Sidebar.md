@@ -2,6 +2,7 @@
 * [Installation](Google-installation)
    * [Project and user](Create-project-and-add-user)
    * [Command line tools](Gcloud-sdk)
+   * [gCloud init](gcloud-init)
    * [TensorFlow](Setup-TensorFlow)
 * [Getting started](Getting-started)
    * [Kubernetes (k8s) management](Managing-kubernetes)
