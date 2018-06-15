@@ -17,9 +17,9 @@ The installation process for computer graphics rendering involves
 * Setting up a google account
 * Adding users
 * Installing the gcloud software developers kit
-* Running gcloud init
 * Installing kubectl
 * Making sure gcloud, gsutil, and kubectl are on your path
+* Running gcloud init
 
 The installation for running tensorflow additionally involves
 
