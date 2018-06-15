@@ -1,10 +1,10 @@
-We describe the installation of isetcloud for the Google Cloud Platform (GCP) on an Ubuntu system. 
+We describe the installation of isetcloud and the related Google Cloud Platform (GCP) command line tools here.  The main description is for an Ubuntu system. The Ubuntu system must be at least version 16.04 LTS.  
 
-The Ubuntu system must be at least version 16.04 LTS.  To check the version of the Ubuntu release you are using run
+To check the version of the Ubuntu release you are using run
 
     lsb_release -a
 
-By setting up on a shared system, new lab members do not have to do much for installation. They only need run the `gcloud init` method described in the installation part of the wiki. The installation of the gcloud, gsutil and kubernetes tools are handled by the system manager (us).
+With a shared system, the installation of the gcloud, gsutil and kubernetes tools are handled by the system manager (us). New lab members must only have the utilities on their path and then run [gcloud init](gcloud-init). 
 
 It is possible, but complicated, to install the GCP tools on a local machine (e.g., a Mac).  We will fill out notes on that another time.
 
