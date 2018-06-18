@@ -1,7 +1,7 @@
 * [Introduction](Home)
 * [Installation](Installation)
    * [Create GCP project](Create-GCP-project)
-   * [Install command line tools](Gcloud-sdk)
+   * [Install command line tools](Install-command-line-tools)
    * [gCloud init](gcloud-init)
    * [Install tensorFlow](Setup-TensorFlow)
 * [Computer graphics](PBRT-rendering)
