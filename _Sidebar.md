@@ -13,7 +13,7 @@
    * [Getting started](Getting-started)
    * [Kubernetes (k8s) management](Managing-kubernetes)
    * [Bucket management](Data-management)
-   * [Utilities](Utilities)
+* [isetcloud utilities](Utilities)
 
 ***
 * [Stanford RDT Notes](Stanford-RDT-Notes)
