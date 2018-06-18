@@ -4,7 +4,7 @@
    * [Command line tools](Install-command-line-tools)
    * [gCloud init](gcloud-init)
    * [TensorFlow](Setup-TensorFlow)
-* [Computer graphics](PBRT-rendering)
+* [Rendering (PBRT)](PBRT-rendering)
    * [Rendering example](Rendering-example)
    * [iset3d on the cloud](iset3d-cloud)
 * [Machine learning](Machine-learning)
