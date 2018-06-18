@@ -2,6 +2,14 @@ In our lab, we use the Remote Desktop (RDT) tools to login to a virtual machine 
 
 Here are some notes about details- that have been annoying to us from time to time - in managing the RDT environment
 
+## Wandell lab VMs
+
+### vistalab
+used for many things, including PBRT rendering and isetcloud
+
+### otherVM
+Zheng set this up for pytorch and tensorflow calculations
+
 ## Restarting
 
 If you forget to close the RDT somewhere and you need to kill it and start it locally, try
