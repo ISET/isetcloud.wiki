@@ -6,13 +6,15 @@ These steps are all managed through the google cloud platform website.  You can 
 If you already have an account, and you are logged into your chrome browser, this will bring you to your dashboard.  If you don't have an account, you will be taken to a site will get you started in creating one.
 
 ## Create an account
-To run on the Google cloud you need an account; to set up an account, you (or your lab) needs to provide a credit card. Say MORE HERE.  Can this happen from the console?  How did we do it?
+To run on the Google cloud you need an account; to set up an account, you (or your lab) needs to provide a credit card and fill out some information on the web page. 
+
+(Say MORE HERE.  Can this happen from the console?  How did we do it?)
 
 ## Create project
 
-Once you have an account, you can create a project from the [cloud console web page](https://console.cloud.google.com).  Click on the project pull down at the upper left of the web page and add a project, giving it a reasonable name. (Google adds some numbers to insure uniqueness).  You will have to configure the project resources, mainly the properties of the storage bucket. The compute cluster used for running kubernetes (k8s) will be created using Matlab functions within matlab2cloud. You don't have to worry about that just now.
+Once you have an account, you create a project from the [cloud console web page](https://console.cloud.google.com).  Click on the project pull down at the upper left of the web page and add a project, giving it a reasonable name. (Google adds some numbers to insure uniqueness).  You will have to configure the project resources, mainly the properties of the storage bucket. The compute cluster used for running kubernetes (k8s) will be created using isetcloud functions. You don't have to worry about that just now.
 
 ## Add user to the project
 
-You control access to your project from the console page.  Select the IAM & admin tab on the left. Choose the 'Add' button at the top of the screen and fill out the forms.  You will have to assign a role. Typically, lab members are Project -> Editors.  One person is the Project -> Owner.
+You control who has access to your project from the console page.  Select the IAM & admin tab on the left. Choose the 'Add' button at the top of the screen and fill out the forms.  You will have to assign a role. Typically, lab members are Project -> Editors.  One person is the Project -> Owner.
 
