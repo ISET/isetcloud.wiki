@@ -1,6 +1,6 @@
 * [Introduction](Home)
 * [Installation](Google-installation)
-   * [Create GCP project](Create-project-and-add-user)
+   * [Create GCP project](Create-GCP-project)
    * [Install command line tools](Gcloud-sdk)
    * [gCloud init](gcloud-init)
    * [Install tensorFlow](Setup-TensorFlow)
