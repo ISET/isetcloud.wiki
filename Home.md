@@ -4,6 +4,6 @@ We developed these methods for a computer graphics rendering application (see [i
 
 The **isetcloud** toolbox may have a broad set of use cases.  We expect to use this toolbox for neuroimaging and vision science simulation applications from its origins in rendering.
 
-
+**Programming note:**  The namespace for isetcloud programming is defined by prepending 'mc' to most of the functions or 's_mc' to the scripts.  The reason for this choice is we initially called isetcloud by the name matlab2cloud, and thus 'mc' made sense.  When we renamed the repository isetcloud, which is less general and more appropriate to what we are doing, we left the namespace as 'mc'.
 
 
