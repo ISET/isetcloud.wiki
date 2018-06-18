@@ -7,3 +7,4 @@ This portion of the wiki describes how we control the rendering.  This code depe
 
 The first wiki subsection illustrates the various s_mcRender* scripts, which are similar but do slightly different things.  The second wiki subsection goes into more detail about the isetcloud portion of this scripts, describing various parameters.
 
+**Programming note:**  The namespace for isetcloud programming is defined by prepending 'mc' to most of the functions or 's_mc' to the scripts.  The reason for this choice is we initially called isetcloud by the name matlab2cloud, and thus 'mc' made sense.  When we renamed the repository isetcloud, which is less general and more appropriate to what we are doing, we left the namespace as 'mc'.
