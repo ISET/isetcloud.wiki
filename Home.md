@@ -4,10 +4,6 @@ We developed these methods for a computer graphics rendering application (see [i
 
 The **isetcloud** toolbox may have a broad set of use cases.  We expect to use this toolbox for neuroimaging and vision science simulation applications from its origins in rendering.
 
-***
-
-**N.B.** We started an implementation for the Alibaba Cloud, but the interface to that system was hard to control strictly programmatically - some web pages needed to be clicked.  So for now we focus on GCP. See the Alibaba instructions at the bottom of the sidebar.
-
 
 
 
