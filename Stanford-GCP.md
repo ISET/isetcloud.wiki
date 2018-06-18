@@ -1,4 +1,8 @@
+In our lab, we use the Remote Desktop (RDT) tools to login to a virtual machine on the GCP.  That machine (an Ubuntu machine) is accessed via the Microsoft Remote Desktop implementation downloaded from the App store.  This provides us with a good graphical interface to the Ubuntu machine.  
 
+Here are some notes about details- that have been annoying to us from time to time - in managing the RDT environment
+
+## Restarting
 
 If you forget to close the RDT somewhere and you need to kill it and start it locally, try
 
