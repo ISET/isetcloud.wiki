@@ -3,7 +3,7 @@ A principal reason we developed _isetcloud_ is to render many synthetic images. 
 * testing novel camera designs, and 
 * assessing how well the data from different camera designs perform in machine-learning applications.
 
-This portion of the wiki describes how we control the rendering.  This code depends on the [iset3d](https://github.com/iset/iset3d.git), which manages the files and data for the PBRT rendering.  The code in _isetcloud_ builds on those functions to control the rendering on the GCP.
+This portion of the wiki describes how we control the rendering.  This code depends on the [iset3d](https://github.com/iset/iset3d/wiki), which manages the files and data for the PBRT rendering.  The code in _isetcloud_ builds on those functions to control the rendering on the GCP.
 
 The first wiki subsection illustrates the various s_mcRender* scripts, which are similar but do slightly different things.  The second wiki subsection goes into more detail about the isetcloud portion of this scripts, describing various parameters.
 
