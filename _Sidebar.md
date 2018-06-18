@@ -10,7 +10,7 @@
    * [Training](Tensorflow-training)
    * [Evaluation](TensorFlow-evaluation)
 * [GCP overview](GCP-overview)
-   * [Getting started](Getting-started)
+   * [Rendering example](Rendering-example)
    * [Kubernetes (k8s) management](Managing-kubernetes)
    * [Bucket management](Data-management)
 
