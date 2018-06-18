@@ -1,5 +1,5 @@
 * [Introduction](Home)
-* [Installation](Google-installation)
+* [Installation](Installation)
    * [Create GCP project](Create-GCP-project)
    * [Install command line tools](Gcloud-sdk)
    * [gCloud init](gcloud-init)
