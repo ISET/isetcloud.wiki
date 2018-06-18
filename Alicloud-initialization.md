@@ -1,3 +1,6 @@
+
+Zhenyi started an implementation for the Alibaba Cloud, but the interface to that system was hard to control strictly programmatically - some web pages needed to be clicked.  So for now we focus on GCP.
+
 Conceptually, these are the steps that happen when we run PBRT on Alicloud
 
 1. Fire up a kubernetes cluster; (k8sCreate)
