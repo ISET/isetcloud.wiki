@@ -1,6 +1,4 @@
-The basic gcloud interactions are described here.  We provide more details about the functions and their use in the following pages.
-
-This page walks through an overview script s_mcTrain_and_Eval which is in isetcloud/scripts.
+This page is an overview of the s_mcRender* scripts.  These initialize the rendering and then send the jobs up to the GCP to run in parallel.
 
 ### Initializing
 ```
