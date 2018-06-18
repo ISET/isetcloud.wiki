@@ -9,7 +9,7 @@
 * [Machine learning](Machine-learning)
    * [Training](Tensorflow-training)
    * [Evaluation](TensorFlow-evaluation)
-* [Process control](Process-control)
+* [GCP](GCP-overview)
    * [Getting started](Getting-started)
    * [Kubernetes (k8s) management](Managing-kubernetes)
    * [Bucket management](Data-management)
