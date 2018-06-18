@@ -9,7 +9,7 @@ We use isetcloud to manage PBRT rendering (computer graphics) and machine learni
 
 In our lab, we installed the GCP and tensorflow uilities on an Ubuntu system used by all our lab members. Hence, the gcloud, gsutil and kubernetes tools were installed by the system manager (us). New lab members must have the utilities on their path and then run [gcloud init](gcloud-init) to personalize the permissions. 
 
-The pages within this section of the wiki (see right) describe how to create a GCP project, add users, install the command line tools, and install tensorflow.
+The pages within this section of the wiki (see right) describe how to create a GCP project, add yourself as a user (gcloud init), install the command line tools, and install tensorflow.
 
 
 
