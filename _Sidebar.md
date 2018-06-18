@@ -9,7 +9,6 @@
    * [iset3d on the cloud](iset3d-cloud)
 * [Machine learning](Machine-learning)
    * [Training](Tensorflow-training)
-   * [Training example](Training-example)
    * [Evaluation](TensorFlow-evaluation)
 * [GCP overview](GCP-overview)
    * [Process management](Process-management)
