@@ -11,7 +11,8 @@
    * [Evaluation](TensorFlow-evaluation)
 * [GCP overview](GCP-overview)
    * [Rendering example](Rendering-example)
-   * [Kubernetes (k8s) management](Managing-kubernetes)
+   * [Training example](Training-example)
+   * [Process management](Process-management)
    * [Bucket management](Data-management)
 
 ***
