@@ -17,7 +17,6 @@
 
 ***
 * [Stanford RDT Notes](Stanford-RDT-Notes)
-* [Local VMs](Local_VMs)
 * [Alicloud initialization](Alicloud-initialization)
-* [Running on alicloud](Running-on-Alicloud)
+   * [Running on alicloud](Running-on-Alicloud)
 * [Support information](Support-information)
