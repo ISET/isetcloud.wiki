@@ -1,3 +1,17 @@
+# How to set up your storage buckets
+1. Create a bucket to hold your rendered data. You can do this in the **Storage** tab by clicking on "**Create Bucket**." Remember the name of your bucket, which will now be referred as [YOUR-BUCKET-NAME].
+2. Push the docker container into a second container bucket:
+   1. Pull the gCloud version of the docker image with `docker pull vistalab/pbrt-v3-spectral:gcloud`
+   2. Retag it with `docker tag vistalab/pbrt-v3-spectral:gcloud gcr.io/[YOUR-BUCKET-NAME]/pbrt-v3-spectral-gcloud`
+   3. Push the new image up to the docker container with `gcloud docker -- push gcr.io/[YOUR-BUCKET-NAME]/pbrt-v3-spectral-gcloud`. You may have to enable Google Container Registry API by following the link given when you try this command. 
+
+That's all! You should now have two storage buckets, one that will hold all your rendering data and the other which will hold the docker image.
+
+If the docker image is ever updated, you will have to repeat the above steps to get an updated image on the cloud. You can check when you last updated the docker container by going to the **Container Registry** tab and checking the date of the most recent image.
+
+
+***
+
 Upload, download, ls, rm
 
 ```
