@@ -3,7 +3,7 @@ This **isetcloud** toolbox simplifies running docker images managed by kubernete
 We developed these methods for a computer graphics rendering application (see [iset3d](https://github.com/isetcam/iset3d/wiki)). In that case, we implemented PBRT in a docker image that could be run in parallel using the **kubernetes** system. We extended the functionality to run certain machine learning cases in which we moved data to the GCP to run TensorFlow models. (Henryk Blasinski, Zhenyi Liu).
 
 <p align="center">
-<img src="https://github.com/iset/isetcloud/wiki/images/isetcloudOverview.png" width="540" height="192">
+<img src="https://github.com/iset/isetcloud/wiki/images/isetcloudOverview.png" width="540" height="212">
 </p>
 
 The **isetcloud** toolbox may have a broad set of use cases.  We expect to use this toolbox for neuroimaging and vision science simulation applications from its origins in rendering.
