@@ -1,4 +1,11 @@
-The s_mcRender* scripts are simple examples that show how to create a kubernetes cluster on the GCP, invoke one or more PBRT docker containers to perform the rendering, and then download the rendered scene. The simplest script is s_mcRender.m
+The s_mcRender* scripts show how to
+
+* create a kubernetes cluster on the GCP
+* upload the data to a GCP bucket
+* invoke one or more PBRT docker containers to perform the rendering
+* download the rendered scene. 
+
+The simplest script is s_mcRender.m, which we describe here.
 
 ## s_mcRender
 ```
