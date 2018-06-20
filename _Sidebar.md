@@ -1,6 +1,6 @@
 * [Introduction](Home)
 * [Installation](Installation)
-   * [Quick Start]((Quick-Start))
+   * [Quick Start](Quick-Start)
    * [GCP project](Create-GCP-project)
    * [Command line tools](Install-command-line-tools)
    * [gCloud init](gcloud-init)
