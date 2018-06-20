@@ -6,7 +6,7 @@
    * [TensorFlow](Setup-TensorFlow)
 * [Rendering (PBRT)](PBRT-rendering)
    * [Rendering example](Rendering-example)
-   * [iset3d on the cloud](iset3d-cloud)
+   * [Rendering multiple images](Rendering-multiple-images)
 * [Machine learning](Machine-learning)
    * [Training](Tensorflow-training)
    * [Evaluation](TensorFlow-evaluation)
