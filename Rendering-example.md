@@ -8,7 +8,10 @@ ieInit;
 if ~mcDockerExists, mcDockerConfig; end % check whether we can use docker
 if ~mcGcloudExists, mcGcloudConfig; end % check whether we can use google cloud sdk;
 ```
-Next, we create a GCP object using the gCloud class.  There are many ways to set the GCP parameters from the gCloud command. We expect, however, that you will frequently set up the same cluster.  Rather than have all the parameters inside the function, you can create a JSON file in the accounts folder following the logic in the mcGCPaccounts m-file.  In our case, we often set up a cluster for PBRT V3 in us-central1 zone with 32 cores.   We saved out the parameters and then initialize that cluster using this function.
+Next, we create a GCP object using the gCloud class.  Starting the cluster from scratch takes about 3 or 4 minutes.  If the cluster already exists, the gCloud call finds it and establishes a connection.  That takes about 10 seconds. 
+
+We frequently set up the same cluster.  In our case, we often set up a cluster for PBRT V3 in us-central1 zone with 32 cores.  To make the code simpler and clearer, we saved the parameters in a JSON file (accounts/gcp-pbrtv3-central-32.json) and initialize the cluster using the data from that file.
+
 ```
 %% Initialize the master Node in the cluster
 
@@ -16,13 +19,15 @@ tic
 gCloud('configuration','gcp-pbrtv3-central-32');
 toc
 ```
-Starting the cluster from scratch takes about 3 or 4 minutes.  If the cluster already exists, the gCloud call finds it and establishes a connection.  That takes about 10 seconds.
+
+You can also set up the GCP parameters by the gCloud command itself, if you do not have a file saved.  For an example of how to save a file, see mcGCPaccounts.m
+
 ```
 % This prints out a summary of the situation.  The command returns a struct
 % with the various fields, as well.
 str = gcp.Configlist;
 ```
-Next, we start to prepare the jobs we will run.  These are executed in a structure that kubernetes calls a POD.
+Next, we prepare the jobs.  The jobs are executed in a structure that kubernetes calls a POD.
 ```
 %% Data definition
 %
@@ -68,7 +73,7 @@ addPBRTTarget(gcp,thisR);
 fprintf('Added one target.  Now %d current targets\n',length(gcp.targets));
 ```
 
-We send up the render command, and we wait for the targets to finish.
+We invoke the GCP render command and wait for the targets to finish.
 ```
 %% This invokes the PBRT-V3 docker image
 
@@ -80,7 +85,8 @@ while cnt < length(gcp.targets)
     pause(5);
 end
 ```
-Jobs is done.  Get the scene and have a great time.
+
+Get the scene and have a look.
 
 ```
 %% Download and show
