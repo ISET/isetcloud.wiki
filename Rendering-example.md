@@ -80,20 +80,13 @@ while cnt < length(gcp.targets)
     pause(5);
 end
 ```
-
-
+Jobs is done.  Get the scene and have a great time.
 
 ```
-%% Remove an existing cluster
+%% Download and show
+scene   = gcp.downloadPBRT(thisR);
 
-gcp.clusterRm(clusterName);
-gcp.Configlist;
-
-%% Push one docker image from docker hub
-% gcp.setDockerImage
-
-%%  How do we shut down the k8s?
-
-% This may be important for saving money!
-% Something like cluster delete
+% Show the first scene (there is only one in this case) in ISET
+ieAddObject(scene{1}); sceneWindow;
+sceneSet(scene,'gamma',0.5);
 ```
