@@ -1,7 +1,7 @@
 After you have
 
 *  Created a GCP account and project
-*  Installed the command line tools
+*  Installed the command line tools (SDK)
 
 then you must initialize access to your account from the command line. This happens by responding to the queries when you run
 
