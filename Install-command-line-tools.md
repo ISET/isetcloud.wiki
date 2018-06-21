@@ -1,15 +1,15 @@
-The GCP interactions are managed programmatically using the gsutil, gcloud and kubectl functions. The suite of tools managed by these command lines are the Gcloud software developers kit (SDK). The Matlab calls we implemented are just wrappers that invoke these tools. 
+The GCP interactions are managed programmatically using the gsutil, gcloud and kubectl functions. The suite of command lione tools is called the Gcloud software developers kit (SDK). The Matlab calls in isetcloud are mainly wrappers that invoke these tools as system commands.
 
 To run the **isetcloud** functions you must have access to the gcloud SDK. 
 
 ## Linux (Ubuntu) platform
 
-The critical utilities are gsutil and gcloud.  These should be installed for everybody on the Ubuntu system by a sysadmin.  You can see if they are on your path by typing
+The critical utilities are gsutil and gcloud.  We installed these in /usr/bin on our Ubuntu system (you need sudo privileges). You can see if they are on your path by typing
 
     which gsutil
     which gcloud
 
-Your sysadmin should also install the google command line tools and kubernetes as described on [this site](https://cloud.google.com/sdk/).  Here were the critical instructions (you can copy and paste from this)
+You should also install kubernetes as described on [this site](https://cloud.google.com/sdk/).  Here were the critical instructions (you can copy and paste from this)
 ```
 # Create environment variable for correct distribution
 export CLOUD_SDK_REPO="cloud-sdk-$(lsb_release -c -s)"
