@@ -3,7 +3,7 @@ These steps are all managed through the google cloud platform website.  You can 
 
     https://console.cloud.google.com
 
-If you already have an account, and you are logged into your chrome browser, this will bring you to your dashboard.  If you don't have an account, you will be taken to a site will get you started in creating one.
+If you already have an account, and you are logged into your chrome browser, this will bring you to your dashboard.  If you don't have an account, you will be taken to a site where you can creating one.
 
 ## Create an account
 To run on the Google cloud you need an account; to set up an account, you (or your lab) needs to provide a credit card and fill out some information on the web page. Setup is fairly straightforward and you can follow the instructions given on the [Google Cloud webpage](https://cloud.google.com/sdk/gcloud/).
