@@ -104,11 +104,9 @@ We also provide some simple utilities of things that we do all the time, like do
 
 It is possible to do these steps locally on your machine.  But since you are reading about the matlab2cloud implementation, we suppose that you would like to learn about how to run this on the cloud.  Just a thought.  We do have flags that allow you to test these steps locally before you start charging your Google account real money.
 
-### Notes
-## Protoc issue
+## Notes
+### Protoc issue
 
-We had to have protoc version 3.3.0 installed on gray for the object_detection code to run.  The issue and solution is described here.
-
-    https://github.com/tensorflow/models/issues/1834
+We had to have protoc version 3.3.0 installed on gray for the object_detection code to run.  The issue and solution is described [here](https://github.com/tensorflow/models/issues/1834).   
 
 On gray, we moved the installed protoc to protoc-2.5.0 and made protoc a link to protoc_3.3/bin/protoc.
