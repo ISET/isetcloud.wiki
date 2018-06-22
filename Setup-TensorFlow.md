@@ -26,7 +26,7 @@ make
 cp -r pycocotools <path_to_tensorflow>/models/research/
 ```
 
-We then had some challenges with the protobuf installation.  There was an [issues thread](https://github.com/tensorflow/models/issues/4002) we found from the error that told us we needed to have protoc3 and how to do the installation.  We put the source code in /usr/local/share and we replaced the /usr/bin/protoc with links to the new installation of protoc.  The protoc3 installation worked
+We then had some challenges with the protobuf installation.  There was an [issues thread](https://github.com/tensorflow/models/issues/4002) we found from the error that told us we needed to have protoc3 (we had 2.5) and how to do the installation.  We put the new protoc source code in /usr/local/share, and we replaced the /usr/bin/protoc with links to the protoc3 installation.  Then the following worked
 
 ```
 # After installing protoc3 properly,
