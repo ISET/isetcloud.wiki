@@ -36,6 +36,6 @@ On a Mac, you download and install for yourself. The SDK package can be download
 
 You will need to make an explicit call to install kubernetes tools
 
-    gcloud components install kubectl
+    sudo gcloud components install kubectl
 
 
