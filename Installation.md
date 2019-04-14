@@ -1,6 +1,7 @@
+### Repository
 Isetcloud is installed with a git clone from github.  
 
-    git clone 
+          https://github.com/ISET/isetcloud.git
 
 ### Dependencies
 Isetcloud dependencies can vary with your application.
