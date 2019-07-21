@@ -64,3 +64,6 @@ Run `gcloud help config` to learn how to change individual settings
 This gcloud configuration is called [default]. You can create additional configurations if you work with multiple accounts and/or projects.
 Run `gcloud topic configurations` to learn more.
 ```
+```
+source ~/.bash_profile
+```
